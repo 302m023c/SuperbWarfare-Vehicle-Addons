@@ -1,0 +1,41 @@
+卓越前线:载具组件 (Superb Warfare: Vehicle Addons)
+Copyright (C) 2026 AutoMods
+License: GNU General Public License v3.0 only (GPL-3.0-only)
+
+本模组是 Superb Warfare（卓越前线）的非官方附属模组，并非 Superb Warfare 官方作品。
+本模组在运行时会加载 Superb Warfare，并使用 Mixin 对其部分类进行兼容/扩展改动。
+本模组自身的完整源代码以 GPL-3.0-only 许可发布，详见 LICENSE。
+
+------------------------------------------------------------------------------
+第三方项目归属 / Third-party attribution
+------------------------------------------------------------------------------
+
+Superb Warfare（卓越前线）
+Copyright (C) Atsuishio, Roki27, Light_Quanta and other contributors
+License: GNU General Public License v3.0 only (GPL-3.0-only) for the code portions;
+         models, textures and other art assets are owned by the Superb Warfare
+         development team and are not covered by the GPL.
+Source:  https://github.com/Mercurows/SuperbWarfare
+Modrinth: https://modrinth.com/mod/superb-warfare
+CurseForge: https://www.curseforge.com/minecraft/mc-mods/superb-warfare
+
+本模组的 jar 不包含 Superb Warfare 的类文件、模型、贴图、音效或其他美术资源。
+Superb Warfare 是运行本模组所必需的独立依赖；其中涉及 Superb Warfare 代码的
+版权仍归原项目作者及贡献者所有，并继续受 GPL-3.0-only 约束。
+本模组仅使用了 Superb Warfare 的运行时 API / Mixin 目标类与控制逻辑，
+没有转载其美术资源。
+
+本模组自行生成的全部图标/贴图（载具雷达、主动防御、拦截弹、维修工具、
+三种维修材料）为本项目原创内容，不属于 Superb Warfare 的美术资源。
+
+------------------------------------------------------------------------------
+对应源码 / Corresponding Source
+------------------------------------------------------------------------------
+
+GPLv3 要求分发目标代码时向接收者提供对应源码（Corresponding Source）。
+本模组每个 1.0.0 jar 的 META-INF/gpl-source/ 内都嵌入了与 jar 完全对应的
+源码、Gradle 构建脚本、许可证和说明文档；同一份源代码也随 CurseForge
+项目文件以 superbwarfare_vehicle_addons-1.0.0-source.zip 提供。
+
+如果你修改并再次分发本模组，请继续遵守 GPL-3.0-only，并保留本 NOTICE、
+LICENSE 以及源代码提供方式。
