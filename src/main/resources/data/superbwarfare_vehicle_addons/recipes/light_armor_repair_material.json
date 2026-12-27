@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    { "item": "superbwarfare:wheel" },
+    { "item": "superbwarfare:wheel" },
+    { "item": "superbwarfare:wheel" },
+    { "item": "superbwarfare:wheel" },
+    { "item": "superbwarfare:wheel" },
+    { "item": "superbwarfare:wheel" },
+    { "item": "superbwarfare:wheel" },
+    { "item": "superbwarfare:wheel" },
+    { "item": "superbwarfare:steel_block" }
+  ],
+  "result": {
+    "item": "superbwarfare_vehicle_addons:light_armor_repair_material",
+    "count": 32
+  },
+  "show_notification": true
+}

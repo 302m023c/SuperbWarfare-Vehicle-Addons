@@ -1,0 +1,32 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "cn.blockforge.generated.safeimpactmode.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "safe_impact_mode.refmap.json",
+  "mixins": [
+    "AerialBombEntityMixin",
+    "AnnihilatorEntityMixin",
+    "C4EntityMixin",
+    "CannonShellEntityMixin",
+    "ChunkMapTrackedEntityMixin",
+    "CustomEventHandlerMixin",
+    "CustomExplosionMixin",
+    "FastThrowableProjectileMixin",
+    "MediumRocketEntityMixin",
+    "MelonBombEntityMixin",
+    "MobDespawnMixin",
+    "SmallCannonShellEntityMixin",
+    "Tm62EntityMixin",
+    "VehicleEntityMixin"
+  ],
+  "client": [
+    "EntityRendererVisibilityMixin",
+    "FarMarkedVehicleClientMixin",
+    "LevelRendererVisibilityMixin",
+    "MarkedEntityInterpolationMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

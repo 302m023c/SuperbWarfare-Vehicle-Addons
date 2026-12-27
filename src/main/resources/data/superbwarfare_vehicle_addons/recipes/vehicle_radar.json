@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "a": { "tag": "forge:plates/steel" },
+    "b": { "item": "superbwarfare:laser_unit" },
+    "c": { "tag": "forge:plates/copper" },
+    "d": { "item": "superbwarfare:fumo_25" },
+    "e": { "item": "superbwarfare:steel_spring" }
+  },
+  "pattern": [
+    "aba",
+    "cdc",
+    "aea"
+  ],
+  "result": {
+    "item": "superbwarfare_vehicle_addons:vehicle_radar",
+    "count": 1
+  },
+  "show_notification": true
+}

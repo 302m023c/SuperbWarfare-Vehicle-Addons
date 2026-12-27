@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "a": { "tag": "forge:plates/steel" },
+    "b": { "item": "superbwarfare:laser_unit" },
+    "c": { "item": "superbwarfare:steel_spring" },
+    "d": { "item": "superbwarfare:intelligent_chip" },
+    "e": { "item": "superbwarfare:battery" }
+  },
+  "pattern": [
+    "aba",
+    "cdc",
+    "aea"
+  ],
+  "result": {
+    "item": "superbwarfare_vehicle_addons:active_defense",
+    "count": 1
+  },
+  "show_notification": true
+}
